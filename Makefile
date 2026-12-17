@@ -22,6 +22,6 @@ cv:
 
 jmp:
 	$(MAKE) -C $(JMP_DIR) report
-	cp $(JMP_DIR)/$(JMP_PDF) $(OUT)/tan_jmp.pdf
+	cp $(JMP_DIR)/$(JMP_PDF) $(OUT)/tan_connection_charges.pdf
 
 .PHONY: all cv jmp

@@ -7,9 +7,9 @@
 {{ $scratch := newScratch }}
 {{ $scratch.Set "pubcnt" 0 }}
 
-{{ with .Site.Data.job_market_paper }}
+{{ with .Site.Data.research }}
 <hr>
-<h2 id="jmp">Job Market Paper</h2>
+<h2 id="research">Research</h2>
 {{ range . }}
 {{ range .works }}
 {{ partial "publication.html" (dict "context" . "pid" ($scratch.Get "pubcnt")) }}
